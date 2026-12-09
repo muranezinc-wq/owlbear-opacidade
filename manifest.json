@@ -1,0 +1,16 @@
+{
+  "name": "Opacidade",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Ajuste a transparência de imagens estáticas e restaure o original.",
+  "icon": "/owlbear-opacidade/icon.svg",
+  "background_url": "/owlbear-opacidade/bg.html",
+  "action": {
+    "title": "Opacidade",
+    "icon": "/owlbear-opacidade/icon.svg",
+    "popover": "/owlbear-opacidade/index.html",
+    "width": 340,
+    "height": 465
+  }
+}
+

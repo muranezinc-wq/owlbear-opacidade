@@ -1,0 +1,10 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Opacidade</title>
+<style>
+*{box-sizing:border-box}body{margin:16px;background:#202233;color:white;font:14px system-ui;color-scheme:dark}select,button,input{width:100%;accent-color:#b6a0ff}select,button{padding:9px;border:0;border-radius:8px;background:#383a50;color:white}button{cursor:pointer;font-weight:600}button:disabled{opacity:.5}div{display:flex;gap:6px;margin:9px 0;align-items:center}output{margin-left:auto;font-size:22px;color:#d4c6ff}figure{margin:10px 0;height:110px;background:repeating-conic-gradient(#48495a 0 25%,#343546 0 50%) 0/20px 20px;border-radius:9px}img{width:100%;height:100%;object-fit:contain}#apply{background:#c7b5ff;color:#201834}p,small{color:#d3d4e3;line-height:1.4}
+</style><select id="pick" aria-label="Imagem da cena"></select><figure><img id="pic" alt=""></figure>
+<div><label for="level">Opacidade</label><output id="val">100%</output></div>
+<input id="level" type="range" min="0" max="100" value="100">
+<div id="steps"></div><div><button id="restore">Restaurar</button><button id="apply">Aplicar</button></div>
+<small>Para um novo valor, salve a cópia e escolha essa mesma imagem no seletor. Use a lista para recuperar imagens a 0%.</small>
+<p id="msg" role="status">Abra na sala do Owlbear. Se não conectar, confira a internet e recarregue.</p>
+<script type="module" src="panel.mjs"></script></html>
