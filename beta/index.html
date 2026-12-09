@@ -1,0 +1,13 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Opacidade Livre</title>
+<style>body{color-scheme:dark;background:#202233;color:#fff;font:14px/1.45 system-ui;margin:17px}select,button,input{width:100%;accent-color:#b99afc}select,button{border:0;border-radius:9px;background:#393b52;color:white;padding:11px;font:inherit;margin:4px 0}button{cursor:pointer}button:disabled{opacity:.45}#test{background:#cabeff;color:#201c37}output{float:right;font:bold 23px system-ui}p{color:#ddd9ef}input[type=checkbox]{width:auto}#msg{color:#9de6d7}small{color:#ccc4ed}</style>
+<small>OPACIDADE LIVRE　/　BETA</small>
+<button id="test" disabled>Testar no centro do tabuleiro</button>
+<label><input id="ok" type="checkbox" disabled>Vi o quadrado azul translúcido.</label>
+<p>Selecione uma imagem estática. O ajuste afeta a sala e depende da extensão em cada navegador.</p>
+<select id="pick" aria-label="Imagem"></select>
+<p><output id="val">100%</output><label for="level">Opacidade</label></p>
+<input id="level" type="range" min="0" max="100" value="100" disabled>
+<button id="reset" disabled>Restaurar original · 100%</button>
+<small>Se a peça sumir, escolha pela lista e restaure. Restaure todas antes de desativar a extensão.</small>
+<p role="status" id="msg">Aguardando a sala do Owlbear…</p>
+<script type="module" src="panel.mjs"></script></html>

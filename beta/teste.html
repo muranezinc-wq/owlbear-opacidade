@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>Teste de transparência</title><p>Testando…</p><script type="module">
+import {render,set,percent,original} from './core.mjs'
+const c=document.createElement('canvas');c.width=c.height=16
+const ctx=c.getContext('2d');ctx.fillStyle='rgba(10,90,180,.6)';ctx.fillRect(0,0,8,16)
+try{
+const i={type:'IMAGE',metadata:{},image:{url:'original',mime:'image/png'}}
+for(const p of [0,1,25,37,50,99,100]){
+ set(i,p)
+ const img=new Image();img.src=render(c,p).url;await img.decode()
+ const t=document.createElement('canvas').getContext('2d');t.drawImage(img,0,0)
+ if(Math.abs(t.getImageData(1,1,1,1).data[3]-153*p/100)>1||t.getImageData(12,1,1,1).data[3]||percent(i)!==p||original(i).url!=='original')throw Error('Falha em '+p)
+}
+if(i.image.url!=='original')throw Error('Restauração')
+document.querySelector('p').textContent='OK · 7 níveis, transparência preexistente e restauração no navegador. A integração com a sala requer o teste do quadrado.'
+}catch(e){document.querySelector('p').textContent=e.message}
+</script>

@@ -1,0 +1,15 @@
+{
+  "name": "Opacidade Livre • Beta",
+  "version": "2.0.0",
+  "manifest_version": 1,
+  "description": "Transparência em memória para imagens estáticas. Teste antes de usar.",
+  "icon": "/owlbear-opacidade/icon.svg",
+  "background_url": "/owlbear-opacidade/beta/bg.html",
+  "action": {
+    "title": "Opacidade Livre",
+    "icon": "/owlbear-opacidade/icon.svg",
+    "popover": "/owlbear-opacidade/beta/index.html",
+    "width": 350,
+    "height": 490
+  }
+}
