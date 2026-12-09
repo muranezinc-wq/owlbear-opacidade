@@ -11,3 +11,9 @@ Adicione a URL do manifest.json publicado pelo GitHub Pages em Extensions → Ad
 ## Publicação
 
 Use o repositório owlbear-opacidade e publique a raiz da branch main no GitHub Pages. Se mudar o caminho do site, ajuste os caminhos em manifest.json.
+
+## Modo ao vivo (experimental)
+
+Selecione uma peça e clique em **Preparar modo ao vivo**. Salve o lote e selecione todas as imagens filtradas no segundo seletor. Marque **Ao vivo** e arraste o controle. A troca acontece na cena compartilhada em passos de 5%. Desmarque para aplicar valores individuais.
+
+A preparação usa até 20 PNGs por peça e pode consumir muito espaço em mapas grandes. Teste primeiro com um token pequeno. A rede e o carregamento das imagens podem causar atraso. Alterações sucessivas podem gerar várias entradas no histórico. Não apague as cópias em uso.

@@ -5,6 +5,8 @@
 <div><label for="level">Opacidade</label><output id="val">100%</output></div>
 <input id="level" type="range" min="0" max="100" value="100">
 <div id="steps"></div><div><button id="restore">Restaurar</button><button id="apply">Aplicar</button></div>
-<small>Para um novo valor, salve a cópia e escolha essa mesma imagem no seletor. Use a lista para recuperar imagens a 0%.</small>
+<button id="prepare" disabled>Preparar modo ao vivo</button>
+<label style="display:block;margin:10px 0"><input id="live" style="width:auto" type="checkbox" disabled> Ao vivo no tabuleiro · passos de 5%</label>
+<small id="hint">A preparação salva até 20 cópias na coleção. Salve o lote e selecione todas as cópias no segundo seletor. Para valores individuais, use Aplicar.</small>
 <p id="msg" role="status">Abra na sala do Owlbear. Se não conectar, confira a internet e recarregue.</p>
-<script type="module" src="panel.mjs"></script></html>
+<script type="module" src="panel.mjs?v=11"></script></html>
